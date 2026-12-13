@@ -12,6 +12,18 @@
 
 Battery Lab measures your battery's real health, charging speed and drain from the phone's own hardware readings, and labels every estimate as an estimate. History, reports and alerts stay on the phone. No internet permission.
 
+### Live and health
+
+- **Live power:** Watts in or out, voltage, current and temperature, updated live.
+- **Battery health:** Estimated usable capacity and wear from repeated charging measurements.
+- **Confidence shown:** Every estimate says how sure it is and what it is based on.
+
+### History and reports
+
+- **Drain by period:** Daily, weekly, monthly and yearly drain, screen on and screen off.
+- **Charging sessions:** Speed classification and time to 80% and 100%.
+- **Exports:** PDF diagnostic report, CSV and JSON readings, saved where you choose.
+
 ## Download the Battery Lab APK
 
 - **Official download:** [torusapps.com/batterylab](https://torusapps.com/batterylab/), with the app's screens, release notes and privacy X-ray.
