@@ -1,9 +1,32 @@
-# Battery Lab
+<p align="center"><img src="screens/batterylab-icon.svg" width="96" height="96" alt="Battery Lab icon"></p>
 
-Battery Lab for Android.
+<h1 align="center">Battery Lab</h1>
 
-**Download and details:** https://torusapps.com/batterylab/
+<p align="center"><b>Battery health, charging and drain, measured properly.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-This repository holds the release files. The source code is private.
+<p align="center"><a href="https://torusapps.com/batterylab/"><b>Download Battery Lab APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/batterylab/privacy/">Privacy policy</a></p>
 
-Developed by Jonathan Jackson.
+<p align="center"><img src="screens/batterylab-1.webp" width="220" alt="Battery Lab screen 1"> <img src="screens/batterylab-2.webp" width="220" alt="Battery Lab screen 2"> <img src="screens/batterylab-3.webp" width="220" alt="Battery Lab screen 3"></p>
+
+## About Battery Lab
+
+Battery Lab measures your battery's real health, charging speed and drain from the phone's own hardware readings, and labels every estimate as an estimate. History, reports and alerts stay on the phone. No internet permission.
+
+## Download the Battery Lab APK
+
+- **Official download:** [torusapps.com/batterylab](https://torusapps.com/batterylab/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/batterylab/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/batterylab/privacy/) and [terms of use](https://torusapps.com/batterylab/terms/).
+
+---
+
+Battery Lab is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
