@@ -17,6 +17,7 @@ Battery Lab measures your battery's real health, charging speed and drain from t
 - **Live power:** Watts in or out, voltage, current and temperature, updated live.
 - **Battery health:** Estimated usable capacity and wear from repeated charging measurements.
 - **Confidence shown:** Every estimate says how sure it is and what it is based on.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ### History and reports
 
