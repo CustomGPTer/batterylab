@@ -1,6 +1,7 @@
-Battery Lab 1.0.4, the first release on TorusApps.com.
+Battery Lab 1.0.5
 
-- About now has Website, Privacy policy and Email, alongside More apps and Check for updates.
-- A smoother start on Android 12 and later, with no blank flash.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Battery Lab follows your phone's language, or pick one in Settings > Language.
 
-Details and downloads: https://torusapps.com/batterylab/
+Nothing else has changed. Install over your current Battery Lab to keep everything.
